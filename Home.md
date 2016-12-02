@@ -15,7 +15,8 @@ var options = {
   "hideDuration": "1000",
   "hideEasing": "linear",
   "showMethod": "fadeIn",
-  "hideMethod": "fadeOut"
+  "hideMethod": "fadeOut",
+  "progressBar": false
 }
 
 plugins.webnotificationsToastr.info("This is my first notification", "Hello Toastr", options);
